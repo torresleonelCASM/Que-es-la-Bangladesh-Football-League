@@ -1,0 +1,301 @@
+
+html, body {
+	height: 100%;
+}
+
+body {
+	margin: 0px;
+	padding: 0px;
+	background: #006A4E url(../images/bg01.png) repeat; /* ruta de imagen */
+	font-size: 10pt;
+	font-weight: 400;
+	color: #F42A41;
+
+}
+
+h1, h2, h3 {
+	margin: 0;
+	padding: 0;
+	color: #333;
+}
+
+p, ol, ul {
+	margin-top: 0;
+}
+
+ol, ul {
+	padding: 0;
+	list-style: none;
+}
+
+p {
+	line-height: 180%;
+}
+
+strong {
+	color: #F42A41;
+}
+
+a {
+	color: #F42A41;
+}
+
+a:hover {
+	text-decoration: underline;
+}
+
+/* CONTENEDOR */
+.container {
+	margin: 0px auto;
+	width: 90%; /* Esto hace que el diseño se adapte al ancho de la pantalla  */
+}
+
+/* Ajuste para imágenes dentro del contenedor */
+img {
+	width: 100%;
+	height: auto;
+	display: block;
+}
+
+/*********************************************************************************/
+/* Header & Navigation                                                           */
+/*********************************************************************************/
+
+#logo {
+	padding: 4em 0em;
+	text-transform: uppercase;
+}
+
+#logo h1 {
+	text-align: center;
+	font-weight: 900;
+	font-size: 2.5em;
+}
+
+#logo a {
+	color: #000000;
+	text-decoration: none;
+}
+
+#menu-bar {
+	background: #F42A41;
+	border-top: 1px solid #000000;
+}
+
+/* Menú con Flexbox  */
+#menu-bar ul {
+	margin: 0;
+	padding: 0;
+	list-style: none;
+	display: flex;
+	justify-content: center; /* Centra los items del menú horizontalmente */
+	flex-wrap: wrap;         /* Si la pantalla se achica, los botones bajan de fila */
+}
+
+#menu-bar a {
+	display: block;
+	padding: 1em 2em;
+	letter-spacing: 1px;
+	text-decoration: none;
+	text-transform: uppercase;
+	font-size: 1em;
+	font-weight: 700;
+	color: #FFF;
+}
+
+#menu-bar .current_page_item a {
+	background: #006A4E;
+	color: #FFF;
+}
+
+#menu-bar a:hover {
+	background: #000000;
+	color: #FFF;
+}
+
+/*********************************************************************************/
+/* Banner                                                                        */
+/*********************************************************************************/
+
+#banner {
+	margin-bottom: 3em;
+}
+
+/*********************************************************************************/
+/* Main Page Wrapper                                                             */
+/*********************************************************************************/
+
+#page-wrapper {
+	padding: 4em 0em 6em 0em;
+	background: #006A4E;
+	border-top: 1px solid #000000;
+}
+
+/*********************************************************************************/
+/* Sección Destacados (4 Columnas organizadas con Flexbox)                       */
+/*********************************************************************************/
+
+#featured {
+	padding-bottom: 6em;
+	color: #000000;
+}
+
+#featured .box-intro {
+	padding-bottom: 1.5em;
+}
+
+/* Contenedor padre de las 4 cajas */
+.featured-columns {
+	display: flex;
+	justify-content: space-between; /* Deja espacio equitativo entre columnas */
+	flex-wrap: wrap;                /* Permite que colapsen al achicar la pantalla */
+	gap: 20px;                      /* Espaciado de separación moderno */
+}
+
+/*  tamaño a la caja para que sea flexible */
+.featured-box {
+	width: 22%;                     /* Cerca del 25% para que entren 4 columnas alineadas */
+	width: 260px;                   /* Al dar un ancho en px, flex-wrap las obligará a bajar si la pantalla reduce su tamaño */
+}
+
+.featured-box img {
+	margin-bottom: 2em;
+}
+
+.featured-box .subtitle {
+	padding-bottom: 1em;
+	font-size: 1.3em;
+	font-weight: 700;
+	color: #333;
+}
+
+/* Redes Sociales dentro de las cajas */
+ul.contact {
+	margin: 0;
+	padding: 2em 0em 0em 0em;
+	list-style: none;
+	display: flex;                  /* Distribución horizontal simple */
+	gap: 10px;
+}
+
+ul.contact li a {
+	display: block;
+	background: #3f3f3f;
+	color: #000000;
+	padding: 5px 10px;
+	text-decoration: none;
+	font-size: 0.9em;
+}
+
+/*********************************************************************************/
+/* Cuerpo del Contenido (Estructura central de 2 columnas)                       */
+/*********************************************************************************/
+
+#page {
+	padding-top: 6em;
+	border-top: 1px solid #000000;
+	color: #717171;
+	display: flex;
+	justify-content: space-between; /* Uno a la izquierda, otro a la derecha */
+	flex-wrap: wrap;                /* Si no caben juntos, el sidebar pasa abajo */
+	gap: 30px;
+}
+
+#content {
+	width: 550px;
+}
+
+#sidebar {
+	width: 550px;
+}
+
+#page .title {
+	margin-bottom: 2em;
+}
+
+#page .title h2 {
+	font-size: 2em;
+	font-weight: 800;
+	color: #333;
+}
+
+.redessize {
+	justify-content: center;
+}
+
+.redes {
+    width: 250px;
+    height: 250px;
+}
+
+/*********************************************************************************/
+/* Sección Footer (4 Columnas organizadas con Flexbox)                           */
+/*********************************************************************************/
+
+#footer-wrapper {
+	padding: 6em 0em;
+	background: #F42A41;
+	border-bottom: 1px solid #000000;
+	border-top: 1px solid #000000;
+}
+
+#footer {
+	color: #000000;
+	display: flex;
+	justify-content: space-around;
+	flex-wrap: wrap;                /* Si la pantalla se reduce, las cajas del pie bajan */
+	gap: 20px;
+}
+
+#footer h2 {
+	letter-spacing: 0.10em;
+	padding-bottom: 1em;
+	font-size: 1.3em;
+	font-weight: 700;
+	color: #333;
+}
+
+/* Formato para cada una de las 4 secciones del footer */
+.footer-box {
+	width: 260px;
+}
+
+/*********************************************************************************/
+/* Botón e Interfaz Genérica                                                     */
+/*********************************************************************************/
+
+.title {
+	margin-bottom: 2em;
+}
+
+.button {
+	display: inline-block;
+	padding: 1em 2em;
+	margin-top: 1em;
+	background: #006A4E;
+	color: #FFF;
+	text-decoration: none;
+	text-transform: uppercase;
+	font-weight: 800;
+	font-size: 0.90em;
+}
+
+.button:hover {
+	background: #006A4E;
+}
+
+/*********************************************************************************/
+/* Copyright                                                                     */
+/*********************************************************************************/
+
+#copyright {
+	padding: 6em 0em;
+	font-size: 0.85em;
+	letter-spacing: 0.10em;
+	text-align: center;
+	color: #000000;
+}
+
+#copyright a {
+	color: #000000;
+}
