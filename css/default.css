@@ -73,7 +73,7 @@ img {
 }
 
 #logo a {
-	color: #F42A41;
+	color: #000000;
 	text-decoration: none;
 }
 
@@ -137,7 +137,7 @@ img {
 
 #featured {
 	padding-bottom: 6em;
-	color: #F42A41;
+	color: #000000;
 }
 
 #featured .box-intro {
@@ -181,7 +181,7 @@ ul.contact {
 ul.contact li a {
 	display: block;
 	background: #3f3f3f;
-	color: #FFFFFF;
+	color: #000000;
 	padding: 5px 10px;
 	text-decoration: none;
 	font-size: 0.9em;
@@ -293,9 +293,9 @@ ul.contact li a {
 	font-size: 0.85em;
 	letter-spacing: 0.10em;
 	text-align: center;
-	color: #F42A41;
+	color: #000000;
 }
 
 #copyright a {
-	color: #F42A41;
+	color: #000000;
 }
